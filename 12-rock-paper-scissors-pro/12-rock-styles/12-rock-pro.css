@@ -1,0 +1,58 @@
+body {
+  background-color: #191919;
+  text-align: center;
+}
+
+p {
+  color: whitesmoke;
+}
+
+.my-move {
+  height: 50px;
+  border: solid white 2px;
+  border-radius: 100%;
+  padding: 10px 10px 20px 10px;
+  align-content: center;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.my-move:hover {
+  background-color: rgba(240, 248, 255, 0.164);
+}
+
+.my-button {
+  background-color: transparent;
+  border: none;
+}
+
+.result {
+  font-size: 25px;
+  font-weight: 500;
+}
+
+.score {
+  margin-top: 60px;
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.reset-score-button {
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 8px 10px;
+  font-weight: 300;
+  border: none;
+  background-color: white;
+  cursor: pointer;
+}
+
+.autoplay-button {
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 8px 10px;
+  font-weight: 300;
+  border: none;
+  background-color: white;
+  cursor: pointer;
+}
